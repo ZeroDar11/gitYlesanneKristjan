@@ -8,7 +8,7 @@ Küsimus: Mis valemiga saab leida kuu nime (nt “Jaanuar”)?
 
 Lahtris E2 on tekst “kass,koer,lind”.
 Küsimus: Mis valemiga saab kuvada ainult esimese sõna (“kass”)?
-
+=left(E2;find(",";E2)-1)
 
 Lahtris F3 on number.
 Küsimus: Mis valemiga saab ümardada arvu lähima täisarvuni?
