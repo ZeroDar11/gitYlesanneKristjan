@@ -16,3 +16,4 @@ Küsimus: Mis valemiga saab ümardada arvu lähima täisarvuni?
 
 Lahtris D5 on ees- ja perenimi “Kristjan Tamm”.
 Küsimus: Mis valemiga saab kuvada ainult eesnime?
+=left(D5;find(" ";D5)-1)
