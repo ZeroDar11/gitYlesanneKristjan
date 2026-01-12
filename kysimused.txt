@@ -12,7 +12,7 @@ Küsimus: Mis valemiga saab kuvada ainult esimese sõna (“kass”)?
 
 Lahtris F3 on number.
 Küsimus: Mis valemiga saab ümardada arvu lähima täisarvuni?
-
+=mround(F3;1)
 
 Lahtris D5 on ees- ja perenimi “Kristjan Tamm”.
 Küsimus: Mis valemiga saab kuvada ainult eesnime?
