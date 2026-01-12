@@ -1,0 +1,18 @@
+Lahtris A2 on eesnimi ja lahtris B2 perenimi.
+Küsimus: Mis valemiga saab kuvada nime kujul "Eesnimi Perenimi" (täielik nimi)?
+
+
+Lahtris D4 on kuupäev.
+Küsimus: Mis valemiga saab leida kuu nime (nt “Jaanuar”)?
+
+
+Lahtris E2 on tekst “kass,koer,lind”.
+Küsimus: Mis valemiga saab kuvada ainult esimese sõna (“kass”)?
+
+
+Lahtris F3 on number.
+Küsimus: Mis valemiga saab ümardada arvu lähima täisarvuni?
+
+
+Lahtris D5 on ees- ja perenimi “Kristjan Tamm”.
+Küsimus: Mis valemiga saab kuvada ainult eesnime?
