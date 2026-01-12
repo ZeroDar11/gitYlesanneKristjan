@@ -1,6 +1,6 @@
 Lahtris A2 on eesnimi ja lahtris B2 perenimi.
 Küsimus: Mis valemiga saab kuvada nime kujul "Eesnimi Perenimi" (täielik nimi)?
-
+=textjoin(" ";true;A2;B2)
 
 Lahtris D4 on kuupäev.
 Küsimus: Mis valemiga saab leida kuu nime (nt “Jaanuar”)?
